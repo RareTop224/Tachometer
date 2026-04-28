@@ -1,21 +1,11 @@
 #ifndef __MAIN_H
 #define __MAIN_H
 
-#ifdef __cplusplus
-extern "C" {
-#endif
-
-/* Includes ------------------------------------------------------------------*/
 #include "stm32f4xx_hal.h"
 
+#define PINA_2	2
 
-/* USER CODE BEGIN EFP */
 void Init_Periph(void);
-/* USER CODE END EFP */
-
-
-#ifdef __cplusplus
-}
-#endif
+void Init_Interrupt(void);
 
 #endif /* __MAIN_H */
